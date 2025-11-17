@@ -1,0 +1,5 @@
+io.allune.quickfixj.spring.boot.starter.autoconfigure.server.QuickFixJServerAutoConfiguration
+io.allune.quickfixj.spring.boot.starter.autoconfigure.server.QuickFixJServerActuatorAutoConfiguration
+io.allune.quickfixj.spring.boot.starter.autoconfigure.client.QuickFixJClientAutoConfiguration
+io.allune.quickfixj.spring.boot.starter.autoconfigure.client.QuickFixJClientActuatorAutoConfiguration
+io.allune.quickfixj.spring.boot.starter.autoconfigure.template.QuickFixJTemplateAutoConfiguration
